@@ -1,0 +1,70 @@
+:root {
+  --color-bg-deep: #0B0B15; /* Deep Indigo / Midnight Blue */
+  --color-bg-hole: #000000; /* Pure Black */
+  
+  --color-text-primary: #F5F5FA; /* Ivory / Off-white */
+  --color-text-secondary: #E0E0E6; /* Slightly dimmer */
+  --color-accent-gold: #F2D6A2; /* Pale Gold */
+  
+  --font-family-base: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  
+  font-family: var(--font-family-base);
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-deep);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg-deep);
+  color: var(--color-text-primary);
+  overflow-x: hidden; /* Hide overflow for smooth transitions */
+}
+
+a {
+  font-weight: 500;
+  color: var(--color-accent-gold);
+  text-decoration: inherit;
+}
+a:hover {
+  filter: brightness(1.2);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: var(--color-accent-gold);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
